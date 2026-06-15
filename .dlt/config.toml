@@ -1,0 +1,8 @@
+# Put your configuration values here
+
+[runtime]
+log_level="INFO"
+# Use the `dlthub_telemetry` setting to enable/disable anonymous usage data reporting.
+# See https://dlthub.com/docs/reference/telemetry for more information.
+dlthub_telemetry = false
+
